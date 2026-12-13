@@ -1,0 +1,93 @@
+{
+  "id": "suvakov-li-liao",
+  "title": "Šuvakov & Dmitrašinović 2013 (Li & Liao values)",
+  "source": "Families from M. Šuvakov and V. Dmitrašinović, PRL 110, 114301 (2013); 10-digit values from X. Li and S. Liao, arXiv:1705.00527 (2017), supplementary tables.",
+  "links": [
+    {
+      "label": "arXiv:1303.0181",
+      "url": "https://arxiv.org/abs/1303.0181"
+    },
+    {
+      "label": "arXiv:1705.00527 (values)",
+      "url": "https://arxiv.org/abs/1705.00527"
+    }
+  ],
+  "masses": [
+    1,
+    1,
+    1
+  ],
+  "notes": "Bodies at (−1, 0), (1, 0), (0, 0) with velocities v, v, −2v, v = (vx, vy). Energy E = −5/2 + 3(vx² + vy²). Closures after one period 5e-11 … 7e-8, limited by the 10 digits (checked 2026-10-30).",
+  "orbits": [
+    {
+      "name": "figure-eight",
+      "kind": "suvakov",
+      "vx": "0.3471168881",
+      "vy": "0.5327249454",
+      "period": "6.3259139829"
+    },
+    {
+      "name": "butterfly I",
+      "kind": "suvakov",
+      "vx": "0.3068934205",
+      "vy": "0.1255065670",
+      "period": "6.2346748391"
+    },
+    {
+      "name": "moth I",
+      "kind": "suvakov",
+      "vx": "0.4644451728",
+      "vy": "0.3960600146",
+      "period": "14.8943051743"
+    },
+    {
+      "name": "yin-yang I",
+      "kind": "suvakov",
+      "vx": "0.2827020949",
+      "vy": "0.3272089716",
+      "period": "10.9633031497"
+    },
+    {
+      "name": "butterfly III",
+      "kind": "suvakov",
+      "vx": "0.4059155671",
+      "vy": "0.2301631260",
+      "period": "13.8671234361"
+    },
+    {
+      "name": "goggles",
+      "kind": "suvakov",
+      "vx": "0.0833000718",
+      "vy": "0.1278892555",
+      "period": "10.4648495256"
+    },
+    {
+      "name": "dragonfly",
+      "kind": "suvakov",
+      "vx": "0.0805842255",
+      "vy": "0.5888360898",
+      "period": "21.2723373956"
+    },
+    {
+      "name": "moth II",
+      "kind": "suvakov",
+      "vx": "0.4391659182",
+      "vy": "0.4529676431",
+      "period": "28.6692709402"
+    },
+    {
+      "name": "moth III",
+      "kind": "suvakov",
+      "vx": "0.3834435199",
+      "vy": "0.3773636946",
+      "period": "25.8392363356"
+    },
+    {
+      "name": "bumblebee",
+      "kind": "suvakov",
+      "vx": "0.1842784887",
+      "vy": "0.5871881740",
+      "period": "63.5343529785"
+    }
+  ]
+}

@@ -1,0 +1,1310 @@
+{
+  "id": "jankovic-2020-bhh-satellites",
+  "title": "Janković, Dmitrašinović & Šuvakov 2020: BHH satellites",
+  "source": "M. R. Janković, V. Dmitrašinović, M. Šuvakov, \"A guide to hunting periodic three-body orbits with non-vanishing angular momentum\", Comput. Phys. Commun. 250 (2020) 107052, Tables 3–6 (99 retrograde BHH satellites, 12 digits).",
+  "links": [
+    {
+      "label": "paper (PDF)",
+      "url": "https://www.scl.rs/papers/MJankovic_2020_CPC.pdf"
+    },
+    {
+      "label": "record",
+      "url": "https://pub.ipb.ac.rs/handle/123456789/132"
+    }
+  ],
+  "masses": [
+    1,
+    1,
+    1
+  ],
+  "notes": "Equal masses. Jacobi vectors ρ = (r1 − r2)/√2 = (a, 0), λ = (r1 + r2 − 2r3)/√6 = (1, 0), ρ̇ = (0, c), λ̇ = (0, d) with d = L − ac. Relative periodic; the paper does not give θ, so θ is fitted by us.",
+  "orbits": [
+    {
+      "name": "#1, L = 0.7, k = 3",
+      "kind": "jacobi-collinear",
+      "L": "0.7",
+      "a": "0.427052524289",
+      "c": "-1.336907801590",
+      "period": "4.46125383",
+      "rotation": "0.3831609900",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 7.1e-9 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#2, L = 0.85, k = 3",
+      "kind": "jacobi-collinear",
+      "L": "0.85",
+      "a": "0.225423376709",
+      "c": "-2.161172667330",
+      "period": "4.93326124",
+      "rotation": "0.06277100943",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 9.1e-9 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#3, L = 0.65, k = 3",
+      "kind": "jacobi-collinear",
+      "L": "0.65",
+      "a": "0.226748054608",
+      "c": "2.494853501883",
+      "period": "5.38634911",
+      "rotation": "-1.687624144",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 8.9e-9 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#4, L = 0.85, k = 4",
+      "kind": "jacobi-collinear",
+      "L": "0.85",
+      "a": "0.236597473885",
+      "c": "-1.986209145030",
+      "period": "4.79387855",
+      "rotation": "-0.2815922897",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 2.6e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#5, L = 0.7, k = 4",
+      "kind": "jacobi-collinear",
+      "L": "0.7",
+      "a": "0.410445264670",
+      "c": "-0.901755581763",
+      "period": "3.04224052",
+      "rotation": "0.01050578513",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 1.3e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#6, L = 0.65, k = 4",
+      "kind": "jacobi-collinear",
+      "L": "0.65",
+      "a": "0.089473243424",
+      "c": "3.863464841380",
+      "period": "6.80175586",
+      "rotation": "-0.3225351649",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 3.7e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#7, L = 0.65, k = 4",
+      "kind": "jacobi-collinear",
+      "L": "0.65",
+      "a": "0.351891702719",
+      "c": "1.961519344674",
+      "period": "5.95736952",
+      "rotation": "-1.003511551",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 1.6e-9 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#8, L = 0.8, k = 5",
+      "kind": "jacobi-collinear",
+      "L": "0.8",
+      "a": "0.278773932080",
+      "c": "-1.610811894950",
+      "period": "4.47639401",
+      "rotation": "0.1404477731",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 1.3e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#9, L = 0.65, k = 5",
+      "kind": "jacobi-collinear",
+      "L": "0.65",
+      "a": "0.131937959644",
+      "c": "3.165458555994",
+      "period": "8.78754480",
+      "rotation": "-1.232002527",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 1.3e-7 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#10, L = 0.8, k = 6",
+      "kind": "jacobi-collinear",
+      "L": "0.8",
+      "a": "0.228399714670",
+      "c": "-1.771422978980",
+      "period": "4.12780456",
+      "rotation": "0.1068371609",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 3.6e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#11, L = 0.9, k = 6",
+      "kind": "jacobi-collinear",
+      "L": "0.9",
+      "a": "0.162112751455",
+      "c": "-2.424555946410",
+      "period": "4.72091689",
+      "rotation": "-0.1973327255",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 3.6e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#12, L = 0.65, k = 6",
+      "kind": "jacobi-collinear",
+      "L": "0.65",
+      "a": "0.335276789538",
+      "c": "2.040219149776",
+      "period": "9.43988995",
+      "rotation": "-1.527764673",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 1.1e-9 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#13, L = 0.8, k = 7",
+      "kind": "jacobi-collinear",
+      "L": "0.8",
+      "a": "0.195389423297",
+      "c": "-1.911145472440",
+      "period": "3.90877460",
+      "rotation": "0.08608085459",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 3.8e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#14, L = 0.85, k = 7",
+      "kind": "jacobi-collinear",
+      "L": "0.85",
+      "a": "0.213186587101",
+      "c": "-1.831539642360",
+      "period": "4.45339868",
+      "rotation": "0.08201449330",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 1.5e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#15, L = 0.9, k = 7",
+      "kind": "jacobi-collinear",
+      "L": "0.9",
+      "a": "0.174854596011",
+      "c": "-2.217240443720",
+      "period": "4.74829390",
+      "rotation": "-0.1753021035",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 4.2e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#16, L = 0.9, k = 7",
+      "kind": "jacobi-collinear",
+      "L": "0.9",
+      "a": "0.269439116363",
+      "c": "-1.452760161970",
+      "period": "4.74215052",
+      "rotation": "-0.1752267624",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 1.2e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#17, L = 0.8, k = 8",
+      "kind": "jacobi-collinear",
+      "L": "0.8",
+      "a": "0.171971993864",
+      "c": "-2.034163513840",
+      "period": "3.75598535",
+      "rotation": "0.07191944904",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 4.0e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#18, L = 0.935548917, k = 8",
+      "kind": "jacobi-collinear",
+      "L": "0.935548917",
+      "a": "0.129471314426",
+      "c": "-2.721144023250",
+      "period": "4.76584900",
+      "rotation": "-0.1520305779",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 4.2e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#19, L = 0.7, k = 8",
+      "kind": "jacobi-collinear",
+      "L": "0.7",
+      "a": "0.537026752182",
+      "c": "-1.208756213130",
+      "period": "15.23729361",
+      "rotation": "1.873548752",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 9.3e-9 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#20, L = 0.85, k = 8",
+      "kind": "jacobi-collinear",
+      "L": "0.85",
+      "a": "0.186299773074",
+      "c": "-1.955937487530",
+      "period": "4.23559872",
+      "rotation": "0.06783243481",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 1.5e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#21, L = 0.9, k = 8",
+      "kind": "jacobi-collinear",
+      "L": "0.9",
+      "a": "0.205445523859",
+      "c": "-1.864664426590",
+      "period": "4.90547644",
+      "rotation": "0.06626418540",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 1.2e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#22, L = 0.935548917, k = 8",
+      "kind": "jacobi-collinear",
+      "L": "0.935548917",
+      "a": "0.273518188668",
+      "c": "-1.304218790410",
+      "period": "4.75908509",
+      "rotation": "-0.1519405539",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 3.5e-9 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#23, L = 0.8, k = 9",
+      "kind": "jacobi-collinear",
+      "L": "0.8",
+      "a": "0.154250567982",
+      "c": "-2.146266402400",
+      "period": "3.64212942",
+      "rotation": "0.06162790226",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 2.0e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#24, L = 0.935548917, k = 9",
+      "kind": "jacobi-collinear",
+      "L": "0.935548917",
+      "a": "0.232402133831",
+      "c": "-1.514749892810",
+      "period": "4.78046677",
+      "rotation": "-0.1396126975",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 3.9e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#25, L = 0.85, k = 9",
+      "kind": "jacobi-collinear",
+      "L": "0.85",
+      "a": "0.166323483739",
+      "c": "-2.067914324720",
+      "period": "4.07742799",
+      "rotation": "0.05769065778",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 3.6e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#26, L = 0.9, k = 9",
+      "kind": "jacobi-collinear",
+      "L": "0.9",
+      "a": "0.182069791972",
+      "c": "-1.978004135720",
+      "period": "4.67040604",
+      "rotation": "0.05574895551",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 3.5e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#27, L = 0.935548917, k = 9",
+      "kind": "jacobi-collinear",
+      "L": "0.935548917",
+      "a": "0.137285145946",
+      "c": "-2.545654735050",
+      "period": "4.78370980",
+      "rotation": "-0.1396567280",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 5.4e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#28, L = 1, k = 9",
+      "kind": "jacobi-collinear",
+      "L": "1",
+      "a": "0.294303286736",
+      "c": "-1.008322699800",
+      "period": "4.76801186",
+      "rotation": "-0.1258795707",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 1.8e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#29, L = 1, k = 9",
+      "kind": "jacobi-collinear",
+      "L": "1",
+      "a": "0.238218402625",
+      "c": "-1.735467337160",
+      "period": "6.99274465",
+      "rotation": "0.06062685504",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 3.4e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#30, L = 0.85, k = 10",
+      "kind": "jacobi-collinear",
+      "L": "0.85",
+      "a": "0.150808938415",
+      "c": "-2.170190077810",
+      "period": "3.95629338",
+      "rotation": "0.05007572434",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 5.3e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#31, L = 1, k = 10",
+      "kind": "jacobi-collinear",
+      "L": "1",
+      "a": "0.209243455808",
+      "c": "-1.847936324290",
+      "period": "6.46969425",
+      "rotation": "0.05028290740",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 2.6e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#32, L = 1, k = 10",
+      "kind": "jacobi-collinear",
+      "L": "1",
+      "a": "0.266925744815",
+      "c": "-1.097311225480",
+      "period": "4.78597293",
+      "rotation": "-0.1159650420",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 1.9e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#33, L = 0.7, k = 10",
+      "kind": "jacobi-collinear",
+      "L": "0.7",
+      "a": "0.442402892100",
+      "c": "-0.700265953090",
+      "period": "6.66684025",
+      "rotation": "0.1183078381",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 2.8e-9 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#34, L = 0.8, k = 11",
+      "kind": "jacobi-collinear",
+      "L": "0.8",
+      "a": "0.129160165070",
+      "c": "-2.343250256240",
+      "period": "3.48168164",
+      "rotation": "0.04767407705",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 4.2e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#35, L = 1, k = 11",
+      "kind": "jacobi-collinear",
+      "L": "1",
+      "a": "0.243617171755",
+      "c": "-1.190238664360",
+      "period": "4.79985962",
+      "rotation": "-0.1079733536",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 3.8e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#36, L = 0.8, k = 12",
+      "kind": "jacobi-collinear",
+      "L": "0.8",
+      "a": "0.119882517495",
+      "c": "-2.431498122390",
+      "period": "3.42239489",
+      "rotation": "0.04273172261",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 1.7e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#37, L = 0.935548917, k = 12",
+      "kind": "jacobi-collinear",
+      "L": "0.935548917",
+      "a": "0.147716034231",
+      "c": "-2.192473293620",
+      "period": "4.68169607",
+      "rotation": "0.03663182161",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 4.5e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#38, L = 1, k = 12",
+      "kind": "jacobi-collinear",
+      "L": "1",
+      "a": "0.223340706817",
+      "c": "-1.288029535680",
+      "period": "4.81093626",
+      "rotation": "-0.1013529630",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 1.0e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#39, L = 0.8, k = 13",
+      "kind": "jacobi-collinear",
+      "L": "0.8",
+      "a": "0.112051269923",
+      "c": "-2.514553762900",
+      "period": "3.37232423",
+      "rotation": "0.03866862735",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 6.1e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#40, L = 0.935548917, k = 13",
+      "kind": "jacobi-collinear",
+      "L": "0.935548917",
+      "a": "0.137088743692",
+      "c": "-2.274985930540",
+      "period": "4.56392294",
+      "rotation": "0.03275500361",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 7.0e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#41, L = 1, k = 13",
+      "kind": "jacobi-collinear",
+      "L": "1",
+      "a": "0.205347639306",
+      "c": "-1.392000632830",
+      "period": "4.81998871",
+      "rotation": "-0.09575176690",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 4.3e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#42, L = 0.8, k = 14",
+      "kind": "jacobi-collinear",
+      "L": "0.8",
+      "a": "0.105352054293",
+      "c": "-2.592836811550",
+      "period": "3.32933694",
+      "rotation": "0.03527167850",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 4.5e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#43, L = 1, k = 14",
+      "kind": "jacobi-collinear",
+      "L": "1",
+      "a": "0.146284147722",
+      "c": "-2.203021298400",
+      "period": "5.44909516",
+      "rotation": "0.02954905776",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 1.7e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#44, L = 0.85, k = 15",
+      "kind": "jacobi-collinear",
+      "L": "0.85",
+      "a": "0.105854763654",
+      "c": "-2.586702862280",
+      "period": "3.60999927",
+      "rotation": "0.02960057837",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 8.7e-9 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#45, L = 1, k = 15",
+      "kind": "jacobi-collinear",
+      "L": "1",
+      "a": "0.136829854037",
+      "c": "-2.277089258430",
+      "period": "5.30678948",
+      "rotation": "0.02668965135",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 2.5e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#46, L = 1, k = 15",
+      "kind": "jacobi-collinear",
+      "L": "1",
+      "a": "0.173982588477",
+      "c": "-1.627461935580",
+      "period": "4.83391624",
+      "rotation": "-0.08672863462",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 4.1e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#47, L = 0.85, k = 16",
+      "kind": "jacobi-collinear",
+      "L": "0.85",
+      "a": "0.100315012262",
+      "c": "-2.656853706660",
+      "period": "3.56736722",
+      "rotation": "0.02727590885",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 9.8e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#48, L = 0.9, k = 17",
+      "kind": "jacobi-collinear",
+      "L": "0.9",
+      "a": "0.102148274757",
+      "c": "-2.632996062570",
+      "period": "3.90923742",
+      "rotation": "0.02353652413",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 8.1e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#49, L = 0.935548917, k = 18",
+      "kind": "jacobi-collinear",
+      "L": "0.935548917",
+      "a": "0.102773178918",
+      "c": "-2.625007735230",
+      "period": "4.19114405",
+      "rotation": "0.02107480390",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 1.7e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#50, L = 1, k = 19",
+      "kind": "jacobi-collinear",
+      "L": "1",
+      "a": "0.110009104810",
+      "c": "-2.537603649510",
+      "period": "4.91429079",
+      "rotation": "0.01901462487",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 1.5e-7 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#51, L = 1.03, k = 20",
+      "kind": "jacobi-collinear",
+      "L": "1.03",
+      "a": "0.111843109779",
+      "c": "-2.516815645433",
+      "period": "5.31721934",
+      "rotation": "0.01780780839",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 7.9e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#52, L = 1.03, k = 21",
+      "kind": "jacobi-collinear",
+      "L": "1.03",
+      "a": "0.106999360702",
+      "c": "-2.572864154118",
+      "period": "5.23675314",
+      "rotation": "0.01660602108",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 7.5e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#53, L = 1.03, k = 22",
+      "kind": "jacobi-collinear",
+      "L": "1.03",
+      "a": "0.102629340641",
+      "c": "-2.626824252565",
+      "period": "5.16461551",
+      "rotation": "0.01554363571",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 1.1e-7 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#54, L = 1.07, k = 22",
+      "kind": "jacobi-collinear",
+      "L": "1.07",
+      "a": "0.112532299117",
+      "c": "-2.509130097108",
+      "period": "5.93058960",
+      "rotation": "0.01594247785",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 1.4e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#55, L = 1.03, k = 23",
+      "kind": "jacobi-collinear",
+      "L": "1.03",
+      "a": "0.098663558847",
+      "c": "-2.678884782752",
+      "period": "5.09949046",
+      "rotation": "0.01459846822",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 9.7e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#56, L = 1.07, k = 23",
+      "kind": "jacobi-collinear",
+      "L": "1.07",
+      "a": "0.107950445783",
+      "c": "-2.561552366744",
+      "period": "5.83679015",
+      "rotation": "0.01492313865",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 4.5e-10 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#57, L = 1.03, k = 24",
+      "kind": "jacobi-collinear",
+      "L": "1.03",
+      "a": "0.095045815614",
+      "c": "-2.729207988143",
+      "period": "5.04033295",
+      "rotation": "0.01375241040",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 1.0e-7 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#58, L = 1.07, k = 24",
+      "kind": "jacobi-collinear",
+      "L": "1.07",
+      "a": "0.103792166702",
+      "c": "-2.612125153377",
+      "period": "5.75238033",
+      "rotation": "0.01401611783",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 9.6e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#59, L = 1.07, k = 25",
+      "kind": "jacobi-collinear",
+      "L": "1.07",
+      "a": "0.099998313989",
+      "c": "-2.661009860717",
+      "period": "5.67592271",
+      "rotation": "0.01320433600",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 6.2e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#60, L = 1.07, k = 26",
+      "kind": "jacobi-collinear",
+      "L": "1.07",
+      "a": "0.096520577947",
+      "c": "-2.708345753387",
+      "period": "5.60626742",
+      "rotation": "0.01247384966",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 1.1e-7 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#61, L = 1.07, k = 27",
+      "kind": "jacobi-collinear",
+      "L": "1.07",
+      "a": "0.093319072567",
+      "c": "-2.754253774713",
+      "period": "5.54248254",
+      "rotation": "0.01181306751",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 7.6e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#62, L = 1.07, k = 28",
+      "kind": "jacobi-collinear",
+      "L": "1.07",
+      "a": "0.090360532835",
+      "c": "-2.798839977984",
+      "period": "5.48380387",
+      "rotation": "0.01121269701",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 1.0e-7 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#63, L = 1.07, k = 29",
+      "kind": "jacobi-collinear",
+      "L": "1.07",
+      "a": "0.087616970029",
+      "c": "-2.842197991476",
+      "period": "5.42959820",
+      "rotation": "0.01066529263",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 3.4e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#64, L = 1.03, k = 30",
+      "kind": "jacobi-collinear",
+      "L": "1.03",
+      "a": "0.078546062730",
+      "c": "-3.001449136918",
+      "period": "4.77275161",
+      "rotation": "0.01010539820",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 4.3e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#65, L = 1.07, k = 30",
+      "kind": "jacobi-collinear",
+      "L": "1.07",
+      "a": "0.085064647578",
+      "c": "-2.884410942736",
+      "period": "5.37933595",
+      "rotation": "0.01016406535",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 9.2e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#66, L = 1.03, k = 31",
+      "kind": "jacobi-collinear",
+      "L": "1.03",
+      "a": "0.076424987284",
+      "c": "-3.042734364817",
+      "period": "4.73851381",
+      "rotation": "0.009663749737",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 1.6e-7 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#67, L = 1.07, k = 31",
+      "kind": "jacobi-collinear",
+      "L": "1.07",
+      "a": "0.082683286816",
+      "c": "-2.925553119986",
+      "period": "5.33257043",
+      "rotation": "0.009703836388",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 9.3e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#68, L = 1.03, k = 32",
+      "kind": "jacobi-collinear",
+      "L": "1.03",
+      "a": "0.074436173120",
+      "c": "-3.083042211579",
+      "period": "4.70642108",
+      "rotation": "0.009255436223",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 4.3e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#69, L = 1.07, k = 32",
+      "kind": "jacobi-collinear",
+      "L": "1.07",
+      "a": "0.080455449983",
+      "c": "-2.965691193228",
+      "period": "5.28892198",
+      "rotation": "0.009279607909",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 9.7e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#70, L = 1.03, k = 33",
+      "kind": "jacobi-collinear",
+      "L": "1.03",
+      "a": "0.072567055606",
+      "c": "-3.122428961620",
+      "period": "4.67626201",
+      "rotation": "0.008877137979",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 2.8e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#71, L = 1.07, k = 33",
+      "kind": "jacobi-collinear",
+      "L": "1.07",
+      "a": "0.078366051119",
+      "c": "-3.004885281315",
+      "period": "5.24806564",
+      "rotation": "0.008887619675",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 1.8e-7 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#72, L = 1.03, k = 34",
+      "kind": "jacobi-collinear",
+      "L": "1.03",
+      "a": "0.070806647363",
+      "c": "-3.160945841855",
+      "period": "4.64785297",
+      "rotation": "0.008525728132",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 1.2e-7 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#73, L = 1.07, k = 34",
+      "kind": "jacobi-collinear",
+      "L": "1.07",
+      "a": "0.076401964229",
+      "c": "-3.043189884203",
+      "period": "5.20972146",
+      "rotation": "0.008524007018",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 1.8e-7 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#74, L = 1.03, k = 35",
+      "kind": "jacobi-collinear",
+      "L": "1.03",
+      "a": "0.069145295338",
+      "c": "-3.198639607087",
+      "period": "4.62103356",
+      "rotation": "0.008198757196",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 6.3e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#75, L = 1.07, k = 35",
+      "kind": "jacobi-collinear",
+      "L": "1.07",
+      "a": "0.074551712461",
+      "c": "-3.080654510153",
+      "period": "5.17364685",
+      "rotation": "0.008186595753",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 5.4e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#76, L = 1.03, k = 36",
+      "kind": "jacobi-collinear",
+      "L": "1.03",
+      "a": "0.067574480868",
+      "c": "-3.235553106562",
+      "period": "4.59566306",
+      "rotation": "0.007893441524",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 1.7e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#77, L = 1.03, k = 37",
+      "kind": "jacobi-collinear",
+      "L": "1.03",
+      "a": "0.066086655842",
+      "c": "-3.271725713345",
+      "period": "4.57161742",
+      "rotation": "0.007607931306",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 4.4e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#78, L = 1.07, k = 37",
+      "kind": "jacobi-collinear",
+      "L": "1.07",
+      "a": "0.071153562285",
+      "c": "-3.153240705933",
+      "period": "5.10748717",
+      "rotation": "0.007579160453",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 1.8e-7 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#79, L = 1.03, k = 38",
+      "kind": "jacobi-collinear",
+      "L": "1.03",
+      "a": "0.064675107247",
+      "c": "-3.307193655949",
+      "period": "4.54878679",
+      "rotation": "0.007340651271",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 1.5e-7 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#80, L = 1.07, k = 38",
+      "kind": "jacobi-collinear",
+      "L": "1.07",
+      "a": "0.069588876352",
+      "c": "-3.188441664622",
+      "period": "5.07705416",
+      "rotation": "0.007304821815",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 1.8e-7 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#81, L = 1.1, k = 39",
+      "kind": "jacobi-collinear",
+      "L": "1.1",
+      "a": "0.072454170036",
+      "c": "-3.124853635110",
+      "period": "5.53965642",
+      "rotation": "0.007125626462",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 4.3e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#82, L = 1.03, k = 39",
+      "kind": "jacobi-collinear",
+      "L": "1.03",
+      "a": "0.063333841711",
+      "c": "-3.341990448546",
+      "period": "4.52707358",
+      "rotation": "0.007089370256",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 9.3e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#83, L = 1.07, k = 39",
+      "kind": "jacobi-collinear",
+      "L": "1.07",
+      "a": "0.068104140192",
+      "c": "-3.222962078095",
+      "period": "5.04818753",
+      "rotation": "0.007047448648",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 1.8e-7 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#84, L = 1.1, k = 40",
+      "kind": "jacobi-collinear",
+      "L": "1.1",
+      "a": "0.070912224143",
+      "c": "-3.158592700200",
+      "period": "5.50480009",
+      "rotation": "0.006875231595",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 9.2e-10 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#85, L = 1.03, k = 40",
+      "kind": "jacobi-collinear",
+      "L": "1.03",
+      "a": "0.062057492484",
+      "c": "-3.376147044334",
+      "period": "4.50639068",
+      "rotation": "0.006853508991",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 1.3e-7 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#86, L = 1.1, k = 41",
+      "kind": "jacobi-collinear",
+      "L": "1.1",
+      "a": "0.069446525539",
+      "c": "-3.191702128170",
+      "period": "5.47170776",
+      "rotation": "0.006640137935",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 6.0e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#87, L = 1.03, k = 41",
+      "kind": "jacobi-collinear",
+      "L": "1.03",
+      "a": "0.060841236077",
+      "c": "-3.409692239688",
+      "period": "4.48666015",
+      "rotation": "0.006631265499",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 2.4e-7 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#88, L = 1.07, k = 41",
+      "kind": "jacobi-collinear",
+      "L": "1.07",
+      "a": "0.065350113732",
+      "c": "-3.290088012685",
+      "period": "4.99465663",
+      "rotation": "0.006579556459",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 1.9e-7 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#89, L = 1.07, k = 41",
+      "kind": "jacobi-collinear",
+      "L": "1.07",
+      "a": "0.065350112192",
+      "c": "-3.290088080655",
+      "period": "4.99465659",
+      "rotation": "0.006579415273",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 8.0e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#90, L = 1.1, k = 42",
+      "kind": "jacobi-collinear",
+      "L": "1.1",
+      "a": "0.068051285222",
+      "c": "-3.224210823950",
+      "period": "5.44023825",
+      "rotation": "0.006418991295",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 7.1e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#91, L = 1.03, k = 42",
+      "kind": "jacobi-collinear",
+      "L": "1.03",
+      "a": "0.059680728422",
+      "c": "-3.442652640917",
+      "period": "4.46781196",
+      "rotation": "0.006421462869",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 1.8e-7 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#92, L = 1.1, k = 43",
+      "kind": "jacobi-collinear",
+      "L": "1.1",
+      "a": "0.066721298871",
+      "c": "-3.256145631480",
+      "period": "5.41026552",
+      "rotation": "0.006210734117",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 1.7e-7 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#93, L = 1.07, k = 43",
+      "kind": "jacobi-collinear",
+      "L": "1.07",
+      "a": "0.069589283429",
+      "c": "-2.997571148119",
+      "period": "4.88748351",
+      "rotation": "-0.03433487364",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 2.0e-7 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#94, L = 1.1, k = 44",
+      "kind": "jacobi-collinear",
+      "L": "1.1",
+      "a": "0.065451870057",
+      "c": "-3.287531720240",
+      "period": "5.38167667",
+      "rotation": "0.006014059031",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 5.9e-8 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#95, L = 1.1, k = 45",
+      "kind": "jacobi-collinear",
+      "L": "1.1",
+      "a": "0.064238759898",
+      "c": "-3.318392179570",
+      "period": "5.35437026",
+      "rotation": "0.005828064388",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 2.3e-7 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#96, L = 1.1, k = 46",
+      "kind": "jacobi-collinear",
+      "L": "1.1",
+      "a": "0.063078117801",
+      "c": "-3.348748949910",
+      "period": "5.32825481",
+      "rotation": "0.005652384086",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 1.2e-7 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#97, L = 1.1, k = 47",
+      "kind": "jacobi-collinear",
+      "L": "1.1",
+      "a": "0.061966455334",
+      "c": "-3.378621962290",
+      "period": "5.30324770",
+      "rotation": "0.005485815109",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 1.8e-7 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#98, L = 1.1, k = 48",
+      "kind": "jacobi-collinear",
+      "L": "1.1",
+      "a": "0.060900580973",
+      "c": "-3.408030582910",
+      "period": "5.27927394",
+      "rotation": "0.005327893581",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 1.1e-7 (DOP853, tol 1e-13)."
+    },
+    {
+      "name": "#99, L = 0.93555, k = 58",
+      "kind": "jacobi-collinear",
+      "L": "0.93555",
+      "a": "0.061515814146",
+      "c": "1.086851979730",
+      "period": "2.57459301",
+      "rotation": "0.01883431611",
+      "computed": [
+        "rotation"
+      ],
+      "notes": "θ fitted by us; closure after rotating 3.1e-7 (DOP853, tol 1e-13)."
+    }
+  ]
+}

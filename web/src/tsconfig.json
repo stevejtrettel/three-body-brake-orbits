@@ -1,0 +1,11 @@
+{
+  // src/ (the mathematics) must run unchanged in the browser, in Web Workers,
+  // and in Node. Checking it with no DOM and no Node types makes any use of
+  // `window`, `document`, `process`, `fs`, ... a type error.
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "lib": ["ES2024"],
+    "types": []
+  },
+  "include": ["./**/*.ts"]
+}

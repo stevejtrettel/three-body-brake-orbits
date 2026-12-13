@@ -1,0 +1,15 @@
+/* What the example pages share: the page itself, headings, controls. */
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--surface); color: var(--text); font: 14px/1.4 system-ui, sans-serif; }
+h1 { margin: 0; font-size: 18px; }
+.sub { margin: 2px 0 0; color: var(--text-2); font-size: 12px; }
+code { font-family: ui-monospace, monospace; font-size: 0.95em; }
+select, button {
+  font: inherit; color: var(--text); background: var(--surface-2);
+  border: 1px solid var(--border); border-radius: 6px; padding: 4px 8px;
+}
+button { cursor: pointer; }
+
+/* Small controls floating over a view (top left). */
+.controls { position: absolute; top: 12px; left: 12px; z-index: 1; display: flex; gap: 10px; align-items: center; }
+.controls label { display: flex; gap: 4px; align-items: center; font-size: 12px; color: var(--text-2); }

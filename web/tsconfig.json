@@ -1,0 +1,23 @@
+{
+  // Whole project: core, tests, scripts. Node runs the .ts sources
+  // directly (type stripping), so only erasable TS syntax is allowed.
+  "compilerOptions": {
+    "target": "ES2024",
+    "lib": ["ES2024", "DOM"],
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "types": ["node"],
+
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "noFallthroughCasesInSwitch": true,
+
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "verbatimModuleSyntax": true,
+    "erasableSyntaxOnly": true,
+    "skipLibCheck": true
+  },
+  "include": ["src/**/*.ts", "viz/**/*.ts", "pages/**/*.ts", "scripts/**/*.ts", "test/**/*.ts", "vite.config.ts"]
+}

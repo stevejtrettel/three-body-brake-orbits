@@ -1,0 +1,5 @@
+{
+  "title": "Free fall: click to launch",
+  "description": "Equal masses start at rest at (−1/2, 0), (1/2, 0), (x, y). Click a point (x, y) in the region x ≥ 0, y ≥ 0, (x + 1/2)² + y² ≤ 1 to integrate that orbit live. Dots: Li & Liao's periodic orbits (Table A1). With “regularize” (on by default), close pairs switch to Levi-Civita coordinates (badge, linking line, log of switches), so orbits through near-collisions carry on. Each syzygy line passes through the center of mass, so it is a point of RP¹: the circle in the triangle's corner collects one mark per syzygy (line at angle φ drawn at 2φ): a dot in the middle body's color, or a ✕ in the colliding pair's colors for a near-collision., with a histogram of the marks around the outside.",
+  "order": 2
+}

@@ -1,0 +1,44 @@
+{
+  "id": "figure-eight",
+  "title": "Chenciner–Féjoz–Montgomery 2005: the figure-eight",
+  "source": "A. Chenciner, J. Féjoz, R. Montgomery, \"Rotating Eights I\", Nonlinearity 18 (2005), §4.4 (15 digits).",
+  "links": [
+    {
+      "label": "PDF",
+      "url": "https://www.ceremade.dauphine.fr/~fejoz/Articles/rotatingEights.pdf"
+    },
+    {
+      "label": "doi:10.1088/0951-7715/18/3/024",
+      "url": "https://doi.org/10.1088/0951-7715/18/3/024"
+    }
+  ],
+  "masses": [
+    1,
+    1,
+    1
+  ],
+  "notes": "Bodies 0, 1 at ±q, body 2 at the origin with velocity v; bodies 0, 1 with −v/2. Period 2π. Closes to ~2e-13 (checked 2026-10-30).",
+  "orbits": [
+    {
+      "name": "Figure-eight",
+      "kind": "cartesian",
+      "period": "6.283185307179586",
+      "q": [
+        "0.965631465375792",
+        "0.241991664955778",
+        "-0.965631465375792",
+        "-0.241991664955778",
+        "0",
+        "0"
+      ],
+      "v": [
+        "0.4672581020814515",
+        "-0.433343615265074",
+        "0.4672581020814515",
+        "-0.433343615265074",
+        "-0.934516204162903",
+        "0.866687230530148"
+      ]
+    }
+  ]
+}

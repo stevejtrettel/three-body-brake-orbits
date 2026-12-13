@@ -1,0 +1,107 @@
+/* Styles for viz/ components, and the shared palette (light and dark are
+   separately chosen steps of the reference palette; see viz/theme.ts).
+   Pages import this from their script: import "<path>/viz/viz.css". */
+
+:root {
+  color-scheme: light;
+  --surface: #fcfcfb;
+  --surface-2: #f3f2ee;
+  --text: #0b0b0b;
+  --text-2: #52514e;
+  --muted: #898781;
+  --grid: #e1e0d9;
+  --border: rgba(11, 11, 11, 0.1);
+  --accent: #2a78d6;
+  --bound: #e9f1fb;
+  /* Chart series beyond the three body colors: categorical slots 4, 5, 7, validated together (all pairs) in both modes. */
+  --series-4: #eda100;
+  --series-5: #e87ba4;
+  --series-7: #6250d6;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --surface: #1a1a19;
+    --surface-2: #232322;
+    --text: #f0efec;
+    --text-2: #c3c2b7;
+    --muted: #898781;
+    --grid: #2c2c2a;
+    --border: rgba(255, 255, 255, 0.1);
+    --accent: #3987e5;
+    --bound: #1f2a38;
+    --series-4: #c98500;
+    --series-5: #d55181;
+    --series-7: #9085e9;
+  }
+}
+
+/* "Integration stopped" message (viz/live-orbit.ts). */
+.overlay {
+  position: absolute; left: 12px; bottom: 12px; padding: 6px 10px;
+  background: var(--surface-2); border: 1px solid var(--border); border-radius: 6px; color: var(--text);
+}
+
+/* Region picker (viz/region-picker.ts). */
+.rp { width: 100%; height: auto; max-height: 100%; font-size: 11px; }
+.rp.rp-inside { cursor: crosshair; }
+.rp-grid { stroke: var(--grid); stroke-width: 1; }
+.rp-axis { stroke: var(--muted); stroke-width: 1; }
+.rp-tick { fill: var(--muted); }
+.rp-region { fill: var(--bound); stroke: var(--accent); stroke-width: 1.5; }
+.rp-point { fill: var(--accent); stroke: var(--surface); stroke-width: 1.5; cursor: pointer; }
+.rp-point:hover, .rp-point:focus { r: 6; }
+.rp-current { fill: none; stroke: var(--text); stroke-width: 2; pointer-events: none; }
+.rp-readout { fill: var(--text-2); font-variant-numeric: tabular-nums; }
+
+/* Shape sphere (viz/shape-sphere-view.ts). */
+.sphere-labels { position: absolute; inset: 0; pointer-events: none; }
+.sphere-label { font-size: 11px; font-weight: 600; color: var(--text); background: var(--surface-2);
+  padding: 0 4px; border-radius: 4px; border: 1px solid var(--border); }
+.sphere-label.collision { color: #e34948; }
+.sphere-hover { position: absolute; left: 10px; top: 8px; font-size: 12px; color: var(--text-2);
+  font-variant-numeric: tabular-nums; pointer-events: none; }
+
+/* Live line chart (viz/line-chart.ts). */
+.line-chart { display: block; font: 11px system-ui, sans-serif; }
+.lc-gridline { stroke: var(--grid); stroke-width: 1; }
+.lc-axis { stroke: var(--muted); stroke-width: 1; }
+.lc-tick { fill: var(--muted); font-variant-numeric: tabular-nums; }
+.lc-label { fill: var(--text-2); }
+.lc-line { stroke: var(--accent); stroke-width: 2; stroke-linejoin: round; }
+.lc-end { fill: var(--text-2); font-size: 11px; paint-order: stroke; stroke: var(--surface); stroke-width: 3px; }
+.lc-guide { stroke: var(--text-2); stroke-width: 1; stroke-dasharray: 5 4; }
+.lc-guide-label { fill: var(--text-2); }
+.lc-crosshair { stroke: var(--muted); stroke-width: 1; stroke-dasharray: 3 3; }
+.lc-dot { fill: var(--accent); stroke: var(--surface); stroke-width: 2; }
+.lc-readout { fill: var(--text); font-variant-numeric: tabular-nums; paint-order: stroke; stroke: var(--surface); stroke-width: 3px; }
+
+/* RP¹: the directions of syzygy lines (viz/rp1-view.ts). */
+.rp1-view { display: block; overflow: visible; }
+.rp1-circle { fill: none; stroke: var(--muted); stroke-width: 1; }
+.rp1-glyph { stroke: var(--muted); stroke-width: 1.5; stroke-linecap: round; }
+.rp1-title { fill: var(--text-2); font: 13px system-ui, sans-serif; text-anchor: middle; }
+.rp1-count { fill: var(--muted); font: 11px ui-monospace, monospace; text-anchor: middle; }
+.rp1-point { stroke: var(--surface); stroke-width: 1; }
+.rp1-cross { stroke-width: 2; stroke-linecap: round; }
+.rp1-density { fill: var(--muted); fill-opacity: 0.55; }
+
+/* The census map and its controls (viz/census-map.ts, viz/census-controls.ts). */
+.census-controls { display: flex; flex-wrap: wrap; gap: 8px 22px; align-items: center; }
+.census-group { display: flex; align-items: center; gap: 8px; }
+.census-label { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; }
+.census-seg { display: inline-flex; background: var(--surface-2); border-radius: 8px; padding: 2px; }
+.census-seg button { border: 0; background: none; color: var(--text-2); font: inherit; font-size: 13px; padding: 4px 10px; border-radius: 6px; cursor: pointer; }
+.census-seg button.on { background: var(--text); color: var(--surface); }
+.census-controls input[type=range] { width: 160px; accent-color: var(--text); }
+.census-letters { font-variant-numeric: tabular-nums; min-width: 2ch; font-weight: 600; }
+.census-card { position: absolute; background: color-mix(in srgb, var(--surface) 93%, transparent); border: 1px solid var(--border);
+  border-radius: 10px; box-shadow: 0 1px 2px rgba(0,0,0,.06), 0 4px 16px rgba(0,0,0,.06); backdrop-filter: blur(6px); padding: 10px 12px; }
+.census-card.empty { color: var(--muted); }
+.census-word { font: 15px/1.5 ui-monospace, "SF Mono", Menlo, monospace; letter-spacing: 0.04em; word-break: break-all; }
+.census-word .pre { font-weight: 700; }
+.census-word .rest { color: var(--text-2); }
+.census-word .lost { color: var(--muted); opacity: 0.55; }
+.census-meta { color: var(--text-2); font-size: 12.5px; margin-top: 4px; font-variant-numeric: tabular-nums; }
+.census-meta a { color: inherit; }
+.census-swatch { display: inline-block; width: 11px; height: 11px; border-radius: 3px; vertical-align: -1px; margin-right: 6px; }

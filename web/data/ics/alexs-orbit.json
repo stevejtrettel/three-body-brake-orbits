@@ -1,0 +1,34 @@
+{
+  "id": "alexs-orbit",
+  "title": "Alex's Orbit",
+  "source": "Table 1, \"Initial state of the orbit of Theorem 1 at t = 0, rounded to 25 digits\" (screenshot from Steve, received 2026-10-30; paper to be cited).",
+  "masses": [
+    1,
+    1,
+    1
+  ],
+  "notes": "Unit masses, G = 1. All three bodies on the x-axis with vertical velocities (y_i = xdot_i = 0). Checked in 50-digit arithmetic: sum x = 0, sum ydot = -5e-24 (rounding), E = -1 to 5e-22, J = 0 to 1e-25. Bodies 0 and 1 start 7.56e-4 apart.",
+  "orbits": [
+    {
+      "name": "Alex's Orbit",
+      "kind": "collinear-vertical",
+      "x": [
+        "-0.01335308690940112864109625",
+        "-0.01410939068865812280484125",
+        "0.02746247759805925144593750"
+      ],
+      "ydot": [
+        "37.34550435046379417146562",
+        "-36.66608946625136876478299",
+        "-0.6794148842124254066826351"
+      ],
+      "notes": "Period and rotation fitted by us: minimize |y(T) − R(θ) y(0)| over T and θ (DOP853 tol 1e-13; closure after rotating 6.1e-4). The orbit starts at a close approach (bodies 0 and 1 are 7.6e-4 apart at speed ~37), so this closure depends strongly on the integrator tolerance.",
+      "period": "10.1265618902",
+      "rotation": "-0.919988315053",
+      "computed": [
+        "period",
+        "rotation"
+      ]
+    }
+  ]
+}

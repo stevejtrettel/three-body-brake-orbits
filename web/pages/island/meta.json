@@ -1,0 +1,5 @@
+{
+  "title": "The 3–4–2 stable island",
+  "description": "Decay-time map of free fall with masses 3, 4, 2 (after Ivan Hristov's maps): bodies at rest at (−1/2, 0), (1/2, 0), (x, y), each start colored by how long the triple lasts before one body escapes. One of the six placements of the masses has a white island of starts that never break up, around a linearly stable collinear orbit. Choose a placement, zoom on the island, and click any pixel to watch that orbit live (switching Levi-Civita regularization). Loads data/decay/.",
+  "order": 8
+}

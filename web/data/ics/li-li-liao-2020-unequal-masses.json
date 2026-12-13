@@ -1,0 +1,410 @@
+{
+  "id": "li-li-liao-2020-unequal-masses",
+  "title": "Li, Li & Liao 2020: unequal masses (sample)",
+  "source": "X. Li, X. Li, S. Liao, \"One family of 13315 stable periodic orbits of the non-hierarchical unequal-mass triple system\", arXiv:2007.10184 (2020). Equal-mass seed from the text, Table 1 (10 digits), and a sample of the 135,445-orbit data file (15 digits).",
+  "links": [
+    {
+      "label": "arXiv:2007.10184",
+      "url": "https://arxiv.org/abs/2007.10184"
+    },
+    {
+      "label": "data",
+      "url": "https://github.com/sjtu-liao/three-body"
+    }
+  ],
+  "masses": [
+    1,
+    1,
+    1
+  ],
+  "notes": "One family (free-group word bABabaBAba), continued in the masses with m3 = 1. q = (x1, 0), (1, 0), (0, 0); v = (0, v1), (0, v2), (0, −(m1 v1 + m2 v2)/m3). Sample: every stable orbit with m1, m2 multiples of 0.05 and every unstable one with m1, m2 multiples of 0.1.",
+  "orbits": [
+    {
+      "name": "equal masses (the seed)",
+      "kind": "li-collinear",
+      "x1": "-0.372008640907423",
+      "v1": "1.21800411067968",
+      "v2": "0.4531080538336022",
+      "period": "7.53971451331772",
+      "notes": "Equal-mass orbit the family starts from (text of the paper)."
+    },
+    {
+      "name": "Table 1: m = (0.87, 0.8, 1), stable",
+      "masses": [
+        0.87,
+        0.8,
+        1
+      ],
+      "kind": "li-collinear",
+      "x1": "-0.1855174644",
+      "v1": "2.0221546880",
+      "v2": "0.3968976468",
+      "period": "5.9889127121",
+      "notes": "Table 1 (10 digits)."
+    },
+    {
+      "name": "Table 1: m = (0.9, 0.85, 1), stable",
+      "masses": [
+        0.9,
+        0.85,
+        1
+      ],
+      "kind": "li-collinear",
+      "x1": "-0.2227468469",
+      "v1": "1.7812769516",
+      "v2": "0.4150035570",
+      "period": "6.3508660391",
+      "notes": "Table 1 (10 digits)."
+    },
+    {
+      "name": "Table 1: m = (0.93, 0.89, 1), stable",
+      "masses": [
+        0.93,
+        0.89,
+        1
+      ],
+      "kind": "li-collinear",
+      "x1": "-0.2610366744",
+      "v1": "1.5883335319",
+      "v2": "0.4304477015",
+      "period": "6.6805531109",
+      "notes": "Table 1 (10 digits)."
+    },
+    {
+      "name": "m = (0.8, 0.8, 1)",
+      "masses": [
+        0.8,
+        0.8,
+        1
+      ],
+      "kind": "li-collinear",
+      "x1": "-1.47319196834968e-01",
+      "v1": "2.39180503076948e+00",
+      "v2": "3.30966270079936e-01",
+      "period": "5.46110286366636e+00",
+      "notes": "Data file (15 digits)."
+    },
+    {
+      "name": "m = (0.8, 0.9, 1)",
+      "masses": [
+        0.8,
+        0.9,
+        1
+      ],
+      "kind": "li-collinear",
+      "x1": "-1.68468743209702e-01",
+      "v1": "2.21186287996141e+00",
+      "v2": "3.24609133346173e-01",
+      "period": "5.69934928627454e+00",
+      "notes": "Data file (15 digits)."
+    },
+    {
+      "name": "m = (0.8, 1, 1)",
+      "masses": [
+        0.8,
+        1,
+        1
+      ],
+      "kind": "li-collinear",
+      "x1": "-1.76346405050291e-01",
+      "v1": "2.15979972487267e+00",
+      "v2": "3.04698333687925e-01",
+      "period": "5.71601104214074e+00",
+      "notes": "Data file (15 digits)."
+    },
+    {
+      "name": "m = (0.8, 1.1, 1)",
+      "masses": [
+        0.8,
+        1.1,
+        1
+      ],
+      "kind": "li-collinear",
+      "x1": "-1.64203405311635e-01",
+      "v1": "2.26307136810767e+00",
+      "v2": "2.78342420422935e-01",
+      "period": "5.52738001510995e+00",
+      "notes": "Data file (15 digits)."
+    },
+    {
+      "name": "m = (0.85, 0.75, 1), stable",
+      "masses": [
+        0.85,
+        0.75,
+        1
+      ],
+      "kind": "li-collinear",
+      "x1": "-1.57965386976480e-01",
+      "v1": "2.24772052968818e+00",
+      "v2": "3.77160173364266e-01",
+      "period": "5.61689878371052e+00",
+      "notes": "Data file (15 digits)."
+    },
+    {
+      "name": "m = (0.9, 0.7, 1)",
+      "masses": [
+        0.9,
+        0.7,
+        1
+      ],
+      "kind": "li-collinear",
+      "x1": "-1.60756140884377e-01",
+      "v1": "2.18440953647578e+00",
+      "v2": "4.23801235692841e-01",
+      "period": "5.72411657468719e+00",
+      "notes": "Data file (15 digits)."
+    },
+    {
+      "name": "m = (0.9, 0.8, 1)",
+      "masses": [
+        0.9,
+        0.8,
+        1
+      ],
+      "kind": "li-collinear",
+      "x1": "-2.01780486715641e-01",
+      "v1": "1.89678863023362e+00",
+      "v2": "4.23479534461941e-01",
+      "period": "6.21524461244156e+00",
+      "notes": "Data file (15 digits)."
+    },
+    {
+      "name": "m = (0.9, 0.85, 1), stable",
+      "masses": [
+        0.9,
+        0.85,
+        1
+      ],
+      "kind": "li-collinear",
+      "x1": "-2.22746846934935e-01",
+      "v1": "1.78127695164077e+00",
+      "v2": "4.15003557019123e-01",
+      "period": "6.35086603914435e+00",
+      "notes": "Data file (15 digits)."
+    },
+    {
+      "name": "m = (0.9, 0.9, 1)",
+      "masses": [
+        0.9,
+        0.9,
+        1
+      ],
+      "kind": "li-collinear",
+      "x1": "-2.41870759273560e-01",
+      "v1": "1.69088748359127e+00",
+      "v2": "4.05349924248484e-01",
+      "period": "6.46320368355267e+00",
+      "notes": "Data file (15 digits)."
+    },
+    {
+      "name": "m = (0.9, 1, 1)",
+      "masses": [
+        0.9,
+        1,
+        1
+      ],
+      "kind": "li-collinear",
+      "x1": "-2.65672397125447e-01",
+      "v1": "1.59864475509425e+00",
+      "v2": "3.82244205814121e-01",
+      "period": "6.57171170561742e+00",
+      "notes": "Data file (15 digits)."
+    },
+    {
+      "name": "m = (0.9, 1.1, 1)",
+      "masses": [
+        0.9,
+        1.1,
+        1
+      ],
+      "kind": "li-collinear",
+      "x1": "-2.62084740390078e-01",
+      "v1": "1.62343359522443e+00",
+      "v2": "3.53534313523996e-01",
+      "period": "6.45096299874727e+00",
+      "notes": "Data file (15 digits)."
+    },
+    {
+      "name": "m = (0.95, 0.95, 1), stable",
+      "masses": [
+        0.95,
+        0.95,
+        1
+      ],
+      "kind": "li-collinear",
+      "x1": "-3.02484551310670e-01",
+      "v1": "1.43074031444010e+00",
+      "v2": "4.31412895737715e-01",
+      "period": "6.97831715763247e+00",
+      "notes": "Data file (15 digits)."
+    },
+    {
+      "name": "m = (1, 0.7, 1)",
+      "masses": [
+        1,
+        0.7,
+        1
+      ],
+      "kind": "li-collinear",
+      "x1": "-1.96118804423523e-01",
+      "v1": "1.88006665684638e+00",
+      "v2": "5.50483232977979e-01",
+      "period": "7.01164655438664e+00",
+      "notes": "Data file (15 digits)."
+    },
+    {
+      "name": "m = (1, 0.8, 1)",
+      "masses": [
+        1,
+        0.8,
+        1
+      ],
+      "kind": "li-collinear",
+      "x1": "-2.51813236364198e-01",
+      "v1": "1.58936337526427e+00",
+      "v2": "5.12125821069251e-01",
+      "period": "7.08394980539438e+00",
+      "notes": "Data file (15 digits)."
+    },
+    {
+      "name": "m = (1, 0.9, 1)",
+      "masses": [
+        1,
+        0.9,
+        1
+      ],
+      "kind": "li-collinear",
+      "x1": "-3.22340150313602e-01",
+      "v1": "1.33876716406842e+00",
+      "v2": "4.79632615595936e-01",
+      "period": "7.28776140089148e+00",
+      "notes": "Data file (15 digits)."
+    },
+    {
+      "name": "m = (1, 1, 1), stable",
+      "masses": [
+        1,
+        1,
+        1
+      ],
+      "kind": "li-collinear",
+      "x1": "-3.72008640907424e-01",
+      "v1": "1.21800411067968e+00",
+      "v2": "4.53108053833604e-01",
+      "period": "7.53971451331775e+00",
+      "notes": "Data file (15 digits)."
+    },
+    {
+      "name": "m = (1, 1.05, 1), stable",
+      "masses": [
+        1,
+        1.05,
+        1
+      ],
+      "kind": "li-collinear",
+      "x1": "-3.80155001791459e-01",
+      "v1": "1.20577473292085e+00",
+      "v2": "4.37849476352284e-01",
+      "period": "7.55476474886681e+00",
+      "notes": "Data file (15 digits)."
+    },
+    {
+      "name": "m = (1, 1.1, 1)",
+      "masses": [
+        1,
+        1.1,
+        1
+      ],
+      "kind": "li-collinear",
+      "x1": "-3.77698563664320e-01",
+      "v1": "1.21778484213108e+00",
+      "v2": "4.21282741254597e-01",
+      "period": "7.48518225426876e+00",
+      "notes": "Data file (15 digits)."
+    },
+    {
+      "name": "m = (1, 1.2, 1)",
+      "masses": [
+        1,
+        1.2,
+        1
+      ],
+      "kind": "li-collinear",
+      "x1": "-3.46478515487563e-01",
+      "v1": "1.30322841056688e+00",
+      "v2": "3.87620071138318e-01",
+      "period": "7.14223152810507e+00",
+      "notes": "Data file (15 digits)."
+    },
+    {
+      "name": "m = (1.05, 1.15, 1), stable",
+      "masses": [
+        1.05,
+        1.15,
+        1
+      ],
+      "kind": "li-collinear",
+      "x1": "-4.33902489100717e-01",
+      "v1": "1.08692248603324e+00",
+      "v2": "4.34547560610893e-01",
+      "period": "7.92359436851508e+00",
+      "notes": "Data file (15 digits)."
+    },
+    {
+      "name": "m = (1.1, 0.9, 1)",
+      "masses": [
+        1.1,
+        0.9,
+        1
+      ],
+      "kind": "li-collinear",
+      "x1": "-3.94109353945057e-01",
+      "v1": "1.12064320762831e+00",
+      "v2": "5.50792914073090e-01",
+      "period": "8.21988274581489e+00",
+      "notes": "Data file (15 digits)."
+    },
+    {
+      "name": "m = (1.1, 1, 1)",
+      "masses": [
+        1.1,
+        1,
+        1
+      ],
+      "kind": "li-collinear",
+      "x1": "-5.15813989912347e-01",
+      "v1": "9.14223359466235e-01",
+      "v2": "5.18726118589078e-01",
+      "period": "8.73984727269492e+00",
+      "notes": "Data file (15 digits)."
+    },
+    {
+      "name": "m = (1.1, 1.1, 1)",
+      "masses": [
+        1.1,
+        1.1,
+        1
+      ],
+      "kind": "li-collinear",
+      "x1": "-5.28314232157473e-01",
+      "v1": "9.13659270936679e-01",
+      "v2": "4.82883175033437e-01",
+      "period": "8.74746079172354e+00",
+      "notes": "Data file (15 digits)."
+    },
+    {
+      "name": "m = (1.1, 1.2, 1)",
+      "masses": [
+        1.1,
+        1.2,
+        1
+      ],
+      "kind": "li-collinear",
+      "x1": "-4.86952151283597e-01",
+      "v1": "9.85370613543732e-01",
+      "v2": "4.44111147859196e-01",
+      "period": "8.32566669292830e+00",
+      "notes": "Data file (15 digits)."
+    }
+  ]
+}
