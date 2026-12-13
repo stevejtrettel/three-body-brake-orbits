@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cylinder sets: the first k syzygies</title>
+    <style>
+      html, body { height: 100%; }
+      body { display: flex; }
+      .pane { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+      .pane + .pane { border-left: 1px solid var(--border); }
+      .pane header { padding: 14px 18px 10px; border-bottom: 1px solid var(--border); min-height: 104px; }
+      .pane header h1 { font-size: 16px; font-weight: 600; }
+      .pane header .sub { margin: 2px 0 10px; font-size: 12.5px; }
+      .stage { position: relative; flex: 1; overflow: hidden; }
+      #map { color: var(--text); background: var(--surface); }
+      #orbit { position: absolute; inset: 0; }
+      #hover { left: 14px; bottom: 14px; max-width: calc(100% - 28px); padding: 7px 10px; pointer-events: none; }
+      #words { left: 14px; right: 14px; bottom: 14px; padding: 10px 14px; }
+      #word { font: 700 34px/1.15 ui-monospace, "SF Mono", Menlo, monospace; letter-spacing: 0.1em; min-height: 1.15em; word-break: break-all; }
+      #status { margin-top: 4px; }
+      .key b { font-family: ui-monospace, monospace; }
+      @media (max-width: 800px) { body { flex-direction: column; } .pane + .pane { border-left: none; border-top: 1px solid var(--border); } .stage { min-height: 340px; } }
+    </style>
+  </head>
+  <body>
+    <section class="pane">
+      <header>
+        <h1>Cylinder sets of equal-mass free fall</h1>
+        <p class="sub">The starts in one set share their first <i>k</i> syzygies. Colors only separate neighboring sets. Click a start to watch its orbit.</p>
+        <div class="census-controls">
+          <div class="census-group"><span class="census-label">View</span>
+            <div class="census-seg" id="view"><button data-v="domain">Anosova domain</button><button data-v="disc">Disc</button></div></div>
+          <div class="census-group"><span class="census-label"><i>k</i></span>
+            <input type="range" id="k" min="1" max="15" step="1" /><span class="census-letters" id="kValue"></span></div>
+        </div>
+      </header>
+      <div class="stage" id="map">
+        <div class="census-card empty" id="hover"></div>
+      </div>
+    </section>
+    <section class="pane">
+      <header>
+        <h1 id="title">Click a start on the map</h1>
+        <p class="sub key">At each syzygy a line is drawn through the three bodies, and its letter says which body is in the middle:
+          <b id="k1">1</b> <b id="k2">2</b> <b id="k3">3</b>.</p>
+      </header>
+      <div class="stage">
+        <div id="orbit"></div>
+        <div id="overlay" class="overlay" hidden></div>
+        <div class="census-card" id="words" hidden>
+          <div id="word"></div>
+          <div class="census-meta" id="status"></div>
+        </div>
+      </div>
+    </section>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

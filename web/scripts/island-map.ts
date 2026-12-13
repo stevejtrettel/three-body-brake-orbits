@@ -1,4 +1,4 @@
-// The tori page's map of the island at masses 2, 3, 4, cut from the escape run's picture.
+// The quasiperiodic page's map of the island at masses 2, 3, 4, cut from the escape run's picture.
 //   node scripts/island-map.ts   →  data/island/island-234.png
 //
 // Source: data/island/2-3-4-sweep-15x-anosova-black.png (4671 × 3553, 1 bit), the black region of the

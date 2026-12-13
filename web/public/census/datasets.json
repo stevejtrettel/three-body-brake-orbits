@@ -1,0 +1,1 @@
+{"S":0.8660254037844386,"tile":256,"maxZoom":5,"datasets":[{"name":"survey","window":[0,0,0.5,0.8660254037844386],"finest":3.90625e-05,"levels":6,"zoom":5,"starts":13873317},{"name":"swirl","window":[0.17,0.64,0.25,0.72],"finest":3.90625e-06,"levels":7,"zoom":5,"starts":2245368}]}

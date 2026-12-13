@@ -15,6 +15,7 @@ export default defineConfig(() => {
   return {
     root: "pages",
     base: "./",
+    publicDir: "../public", // served as is: the census map's tiles, at census/
     build: { outDir: "../dist", emptyOutDir: true, rollupOptions: { input: pages } },
   };
 });

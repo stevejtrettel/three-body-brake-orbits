@@ -80,6 +80,7 @@ export async function mountSectionPage(opts: SectionPageOptions): Promise<void> 
   document.title = scene.title;
   $("infoTitle").textContent = scene.title;
   $("mapTitle").textContent = scene.mapTitle;
+  document.querySelector("main")!.classList.toggle("tall", scene.mapShape === "tall");
   $("secTitle").textContent = scene.sectionTitle;
   $("sceneInfo").innerHTML = scene.info;
 

@@ -51,6 +51,8 @@ export interface Scene {
   /** Names of the plane's coordinates, e.g. ["ẋ₃", "ẏ₃"]. */
   readonly planeNames: readonly [string, string];
   readonly grid: Grid;
+  /** "tall": the map is a tall column at the left of the page, for a plane region taller than wide. Otherwise it sits above the orbit. */
+  readonly mapShape?: "tall";
   /** The view the map opens on (and double-click returns to). */
   readonly frame: { readonly x0: number; readonly x1: number; readonly y0: number; readonly y1: number };
   /** Marked points (a dot each), e.g. the periodic orbit. */

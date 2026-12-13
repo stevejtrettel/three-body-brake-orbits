@@ -26,11 +26,18 @@ header .ctl { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center
 #lookBtn { margin-left: auto; font: 14px system-ui; }
 #infoBtn { margin-left: 6px; font: italic 600 14px Georgia, serif; }
 
-/* Panels: left, the starts, a tall column; right, the section above the orbit (landscape). */
-main { flex: 1; display: grid; grid-template-columns: clamp(240px, 27vw, 420px) 1fr; grid-template-rows: 1fr minmax(160px, 30%); min-height: 0; }
-#mapPane { grid-column: 1; grid-row: 1 / 3; border-right: 1px solid var(--border); }
-#secPane { grid-column: 2; grid-row: 1; border-bottom: 1px solid var(--border); }
-#orbitPane { grid-column: 2; grid-row: 2; }
+/* Panels: left, the starts above the orbit (both landscape); right, the section, full height. */
+main { flex: 1; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; min-height: 0; }
+#mapPane { grid-column: 1; grid-row: 1; border-bottom: 1px solid var(--border); }
+#orbitPane { grid-column: 1; grid-row: 2; }
+#secPane { grid-column: 2; grid-row: 1 / 3; border-left: 1px solid var(--border); }
+/* A scene with mapShape "tall": left, the starts, a tall column; right, the section above the orbit. */
+@media (min-width: 801px) {
+  main.tall { grid-template-columns: clamp(240px, 27vw, 420px) 1fr; grid-template-rows: 1fr minmax(160px, 30%); }
+  main.tall #mapPane { grid-row: 1 / 3; border-bottom: none; border-right: 1px solid var(--border); }
+  main.tall #secPane { grid-row: 1; border-left: none; border-bottom: 1px solid var(--border); }
+  main.tall #orbitPane { grid-column: 2; grid-row: 2; }
+}
 @media (max-width: 800px) {
   main { grid-template-columns: 1fr; grid-template-rows: none; grid-auto-rows: minmax(320px, 1fr); }
   #mapPane, #orbitPane, #secPane { grid-column: auto; grid-row: auto; }
