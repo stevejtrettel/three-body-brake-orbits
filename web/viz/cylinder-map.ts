@@ -11,7 +11,8 @@
 //
 // Drawing. Each pixel of the canvas is a start: its census word is read from the tiles, cut to k
 // letters, and colored. A line is drawn where neighboring pixels have different words, darker and
-// wider the earlier the letter at which the words first differ.
+// wider the earlier the letter at which the words first differ. A sliver of starts without a trusted
+// word between two sets (at most two samples across) is drawn as their border.
 //
 // Colors (after the figure code of the paper, choreographies figures/lib/shape-disc.ts). They are
 // chosen once, on a raster of the whole view, for k = 1, 2, … in turn:
@@ -175,10 +176,10 @@ export class CylinderMap {
     return out;
   }
 
-  /** The census word index at a point of the domain, from the deepest ready tile at zoom ≤ z (−1: no start, or no tile yet). */
+  /** The census word index at a point of the domain, from the deepest ready tile at zoom ≤ z, down to REF_ZOOM (−1: no start there). */
   private wordAt(x0: number, y0: number, z: number): number {
     const T = this.census.tile, S = this.census.S;
-    for (let zz = z; zz >= 0; zz--) {
+    for (let zz = z; zz >= REF_ZOOM; zz--) {
       const p = this.store.pixel(zz), [x, y] = clampInside(x0, y0, 0.75 * p), tx = Math.floor(x / (T * p)), ty = Math.floor((S - y) / (T * p));
       const key = (zz * 8192 + tx) * 8192 + ty;
       let t = this.frameTiles.get(key);
@@ -213,7 +214,7 @@ export class CylinderMap {
   // --- The colors: reference rasters, then a coloring for each k.
 
   private async prepare(): Promise<void> {
-    const C = this.census, say = this.options.onStatus ?? (() => {});
+    const say = this.options.onStatus ?? (() => {});
     say("Loading the census…");
     const side = 2 ** REF_ZOOM, wanted: Promise<Tile>[] = [];
     for (let tx = 0; tx < side; tx++) for (let ty = 0; ty < side; ty++) if (this.store.exists(REF_ZOOM, tx, ty)) wanted.push(this.store.ensure(REF_ZOOM, tx, ty));
@@ -239,7 +240,6 @@ export class CylinderMap {
     const all: Colors[] = [];
     for (let k = 1; k <= MAX_K; k++) all.push(this.colorsFor(k, all[k - 2] ?? null));
     this.colors = all;
-    void C;
     say("");
     this.requestDraw();
   }
@@ -371,10 +371,14 @@ export class CylinderMap {
   }
   private toScreen(x: number, y: number): [number, number] { const v = this.view; return [this.canvas.clientWidth / 2 + (x - v.cx) * v.s, this.canvas.clientHeight / 2 - (y - v.cy) * v.s]; }
   private toWorld(px: number, py: number): [number, number] { const v = this.view; return [v.cx + (px - this.canvas.clientWidth / 2) / v.s, v.cy - (py - this.canvas.clientHeight / 2) / v.s]; }
-  /** The tile zoom whose pixels are about a screen pixel's size in the domain. */
+  /**
+   * The tile zoom whose pixels are about a screen pixel's size in the domain. Never coarser than
+   * REF_ZOOM: those tiles are all loaded before the first drawing, so a sample always has a word,
+   * from a finer tile once it arrives.
+   */
   private zoomNow(scale = 1): number {
     const size = (this.mode === "disc" ? 0.5 : 1) / (this.view.s * scale * devicePixelRatio);
-    return Math.max(0, Math.min(this.census.maxZoom, Math.ceil(Math.log2(this.store.pixel(0) / size) - 0.2)));
+    return Math.max(REF_ZOOM, Math.min(this.census.maxZoom, Math.ceil(Math.log2(this.store.pixel(0) / size) - 0.2)));
   }
   private clampView(): void {
     const f = this.fitView().s, v = this.view, [x0, y0, x1, y1] = this.box();
@@ -482,6 +486,24 @@ export class CylinderMap {
       if (strength > line[a]!) line[a] = strength;
       if (j <= 2 && strength > line[b]!) line[b] = strength; // the first borders: two samples wide
     };
+    // A sliver of samples without a word (at most GAP across) between two samples with words: the
+    // starts on a border, whose orbits pass too near a collision for the census to trust the next
+    // letter. It is drawn as that border, or, between two samples of one set, as that set.
+    const GAP = 2, near = (p: number, step: number, n: number): number => {
+      for (let m = 1; m <= n; m++) { const a = set[p + m * step]; if (a === undefined || a === -2) return -1; if (a >= 0) return p + m * step; }
+      return -1;
+    };
+    for (let j = GAP; j < h - GAP; j++) for (let i = GAP; i < w - GAP; i++) {
+      const p = j * w + i;
+      if (set[p] !== -1) continue;
+      for (const step of [1, w]) {
+        const a = near(p, -step, GAP), b = a < 0 ? -1 : near(p, step, GAP);
+        if (b < 0) continue;
+        if (set[a] === set[b]) { rgb[p] = rgb[a]!; line[p] = -1; } // marked: takes this color below
+        else { const d = firstDifference(a, b); if (d <= k) { rgb[p] = rgb[a]!; line[p] = Math.max(line[p]!, Math.min(1, Math.max(0.22, 1.9 * 0.7 ** (d - 1)))); } }
+        break;
+      }
+    }
     for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) {
       const p = j * w + i, a = set[p]!;
       if (a < 0) continue;
@@ -493,7 +515,7 @@ export class CylinderMap {
     for (let p = 0; p < w * h; p++) {
       const a = set[p]!;
       if (a === -2) continue; // outside the region: transparent
-      const base = a < 0 ? BLANK : PASTELS[rgb[p]!]!, t = line[p]!;
+      const filled = a >= 0 || line[p] !== 0, base = filled ? PASTELS[rgb[p]!]! : BLANK, t = Math.max(0, line[p]!);
       d[4 * p] = base[0] + t * (INK[0] - base[0]); d[4 * p + 1] = base[1] + t * (INK[1] - base[1]); d[4 * p + 2] = base[2] + t * (INK[2] - base[2]); d[4 * p + 3] = 255;
     }
     rc.putImageData(img, 0, 0);

@@ -116,7 +116,6 @@ const map = new CylinderMap($("map"), census, {
   onStatus: (text) => { status = text; hover(null); },
 });
 
-(window as unknown as { __map: unknown }).__map = map; // DEBUG
 const slider = $("k") as HTMLInputElement;
 function setK(value: number): void {
   k = value;
